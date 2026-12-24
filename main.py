@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "You bring the brief. This agent brings the build, "
-    "the win, and the receipt."
+    "It came for the bounty, coded the build, "
+    "and collected on make.fun."
 )
 
 
