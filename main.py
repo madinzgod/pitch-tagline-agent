@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "Give this agent a make.fun brief and it will build an entry "
-    "and try to win the bounty."
+    "You bring the brief. This agent brings the build, "
+    "the win, and the receipt."
 )
 
 
