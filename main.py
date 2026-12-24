@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "It came for the bounty, coded the build, "
-    "and collected on make.fun."
+    "This agent doesn't just make.fun — it makes the build, "
+    "wins the bounty, and banks the prize."
 )
 
 
